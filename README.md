@@ -1,2 +1,10 @@
-# aws-platform-iac
-AWS Platform Engineering Project
+## AWS Platform Engineering Project
+
+Architecture:
+- Landing Zone
+- VPC
+- EKS
+- Observability
+- CI/CD
+- Secrets
+- Policy guardrails
